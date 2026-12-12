@@ -1,0 +1,13 @@
+WeSpeaker project — VoxCeleb ResNet34-LM r-vector, 256 dimensions.
+Official release: https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM/tree/f0c48c298fd835726c27956a5d617bad7115627e
+Unmodified voxceleb_resnet34_LM.onnx, 26,530,309 bytes. SHA-256 from the Git LFS pointer:
+7bb2f06e9df17cdf1ef14ee8a15ab08ed28e8d0ef5054ee135741560df2ec068
+MODEL_CARD.md is the upstream README at that revision; see it for citations and evaluation.
+Weights: Creative Commons Attribution 4.0 International per the model card.
+LICENSE.txt: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+
+Runtime tested on Windows x64, Python 3.13.9. Existing numpy==2.5.5,
+av==19.0.2 and onnxruntime==1.32.0; added kaldi-native-fbank==1.23.3
+(pip install --only-binary=:all: --no-deps kaldi-native-fbank==1.23.3).
+Tests also use the existing piper-tts==1.9.0 and local Lessac/Ryan voices.
+Run setup_speaker_model.py to verify or restore the model. Embedding never downloads it.

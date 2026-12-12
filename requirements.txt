@@ -1,0 +1,5 @@
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+boto3>=1.35,<2
+pillow>=11,<13
+sounddevice>=0.5,<1

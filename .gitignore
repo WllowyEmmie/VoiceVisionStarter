@@ -1,0 +1,9 @@
+.venv/
+private_data/
+audio/
+voices/
+models/**/*.onnx
+models/**/*.part
+__pycache__/
+*.log
+.env

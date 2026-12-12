@@ -1,0 +1,14 @@
+SSD-MobileNetV1-12: unmodified ONNX Model Zoo pretrained COCO object detector.
+Upstream: https://github.com/onnx/models/tree/main/validated/vision/object_detection_segmentation/ssd-mobilenetv1
+Mirror: https://huggingface.co/onnxmodelzoo/ssd_mobilenet_v1_12/tree/019281f3fcb151a90e491f3b2f0273f9f31bd6be
+Both public Git LFS pointers identify the same 29,461,455-byte artifact:
+SHA-256 b8fba5e404077d4048d27fcd1667e85e27e192eb9bf51e696c46a3acd7d21058
+
+License notices are inconsistent: the model card identifies MIT in its text
+and SPDX comment, but Apache-2.0 in its Hugging Face metadata. The upstream
+repository LICENSE is Apache-2.0. MODEL_CARD.md and ONNX_MODEL_ZOO_LICENSE
+preserve these sources. Confirm the applicable terms before redistribution.
+
+Only explicit setup contacts the mirror (ordinary HTTPS download metadata).
+Inference uses local CPU execution, disables ORT telemetry, and does not log,
+write, or upload images or detections. The model is verified before loading.
